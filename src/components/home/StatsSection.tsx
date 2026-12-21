@@ -1,10 +1,10 @@
 import { Award, Users, Wrench, Clock } from "lucide-react";
 
 const stats = [
-  { icon: Award, value: "15+", label: "Years in Business" },
-  { icon: Users, value: "5,000+", label: "Jobs Completed" },
+  { icon: Award, value: "CSLB", label: "Licensed & Insured" },
+  { icon: Users, value: "Local", label: "Glendale & Nearby" },
   { icon: Wrench, value: "10+", label: "Electrical Services" },
-  { icon: Clock, value: "24/7", label: "Emergency Available" },
+  { icon: Clock, value: "Same-Day", label: "Service Available" },
 ];
 
 export function StatsSection() {

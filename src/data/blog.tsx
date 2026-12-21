@@ -9,12 +9,13 @@ export const blogPosts = [
       <>
         <p>Upgrading your electrical panel is one of the most important investments you can make in your Glendale home. Whether you are installing solar, buying an EV, or simply replacing an unsafe Federal Pacific panel, understanding the cost breakdown is crucial.</p>
         
-        <h2>Average Costs in Glendale</h2>
-        <p>The total cost of a panel upgrade typically ranges from <strong>$2,500 to $4,500</strong> for a standard 200-amp service upgrade. This includes:</p>
+        <h2>Factors That Affect Panel Upgrade Costs</h2>
+        <p>The total cost of a <a href="/electrical-panel-upgrade-glendale-ca" className="text-yellow-600 font-semibold hover:underline">200-amp electrical panel upgrade in Glendale, CA</a> typically ranges from <strong>$2,500 to $4,500</strong>, depending on your home&apos;s setup. Key cost factors include:</p>
         <ul>
-          <li><strong>The Panel and Materials:</strong> $500 - $800</li>
-          <li><strong>Labor:</strong> $1,500 - $2,500</li>
-          <li><strong>City of Glendale Permits:</strong> $150 - $300</li>
+          <li><strong>Service Amperage &amp; Panel Hardware:</strong> Upgrading from 60A or 100A to a 200-amp main breaker panel with whole-home surge protection.</li>
+          <li><strong>Grounding &amp; Bonding Updates:</strong> Bringing older Glendale homes up to current California Electrical Code (CEC) grounding electrode standards.</li>
+          <li><strong>Overhead vs. Underground Service:</strong> Overhead weatherhead/mast replacements or underground trenching requirements.</li>
+          <li><strong>City of Glendale Permits &amp; GWP Coordination:</strong> Permit fees, meter spot approvals, and Glendale Water &amp; Power (GWP) disconnect/reconnect scheduling.</li>
         </ul>
 
         <h2>Why Glendale Homes Need Upgrades</h2>
@@ -59,8 +60,14 @@ export const blogPosts = [
         <h2>2. Short Circuit</h2>
         <p>A short circuit occurs when a "hot" wire touches another hot wire or a "neutral" wire. This causes a massive surge in current, tripping the breaker instantly. You may see sparks or smell burning plastic.</p>
         <h2>3. Ground Fault</h2>
-        <p>Similar to a short circuit, a ground fault happens when a hot wire touches a ground wire or the side of a metal outlet box. This is particularly dangerous in wet areas like kitchens and bathrooms.</p>
-        <p>Never ignore a breaker that trips repeatedly. Call a professional to diagnose the root cause safely.</p>
+        <p>Similar to a short circuit, a ground fault happens when a hot wire touches a ground wire or the side of a metal outlet box. This is particularly dangerous in wet areas like kitchens, bathrooms, and outdoor outlets.</p>
+        <h2>When to Call a Licensed Electrician</h2>
+        <p>If a breaker trips once when you run two high-wattage appliances together, unplugging one device may solve it. However, call a licensed electrician for <a href="/electrical-repair-glendale-ca" className="text-yellow-600 font-semibold hover:underline">electrical repair in Glendale</a> if:</p>
+        <ul>
+          <li>The breaker trips immediately after resetting it.</li>
+          <li>You notice a burning smell, buzzing sound, or warm panel cover (treat this as an <a href="/emergency-electrician-glendale-ca" className="text-yellow-600 font-semibold hover:underline">electrical emergency</a>).</li>
+          <li>Multiple breakers trip frequently, which may indicate an overloaded or aging panel.</li>
+        </ul>
       </>
     ),
     date: "2024-04-05",
@@ -68,20 +75,29 @@ export const blogPosts = [
   },
   {
     title: "Do I Need a 200-Amp Electrical Panel?",
-    excerpt: "Modern homes require more power than ever. Find out if a 200-amp service upgrade is right for your electrical needs.",
+    excerpt: "Modern homes require more power than ever. Learn the signs you need a 200-amp service upgrade, how load calculations work, and what Glendale homeowners should expect.",
     slug: "do-i-need-200-amp-electrical-panel",
     content: (
       <>
-        <p>Decades ago, a 100-amp panel was more than enough. Today, with central AC, multiple TVs, home offices, and electric vehicles, 200 amps is the new standard.</p>
-        <h2>Signs You Need an Upgrade</h2>
-        <p>You likely need a 200-amp panel if you are:</p>
+        <p>Decades ago, a 60-amp or 100-amp electrical panel was enough for a typical home. Today, with central air conditioning, electric vehicle chargers, home offices, and modern kitchen appliances, 200 amps has become the standard for safe, reliable residential power in Glendale.</p>
+
+        <h2>Signs You Need a 200-Amp Panel Upgrade</h2>
+        <p>You should consider scheduling a load calculation for a <a href="/electrical-panel-upgrade-glendale-ca" className="text-yellow-600 font-semibold hover:underline">200-amp electrical panel upgrade</a> if you are:</p>
         <ul>
-          <li>Installing a Level 2 EV charger</li>
-          <li>Switching from gas to electric appliances (induction range, heat pump)</li>
-          <li>Adding an ADU (Accessory Dwelling Unit)</li>
-          <li>Experiencing frequently tripped breakers</li>
+          <li><strong>Installing a Level 2 EV charger:</strong> Most home EV chargers require a dedicated 40-amp to 60-amp 240V circuit, which can easily overload an older 100-amp service.</li>
+          <li><strong>Switching from gas to electric appliances:</strong> Induction ranges, heat pump HVAC systems, and electric tankless water heaters draw significant continuous amperage.</li>
+          <li><strong>Adding an ADU or remodeling:</strong> Building an Accessory Dwelling Unit or expanding your living space in Glendale typically triggers modern NEC load requirements.</li>
+          <li><strong>Experiencing warning signs:</strong> Frequently tripping breakers, flickering lights when large appliances start, a warm panel cover, or a panel that still uses fuses or recalled brands (such as Federal Pacific or Zinsco).</li>
         </ul>
-        <p>Upgrading to 200 amps not only makes your home safer and more capable but can also increase its resale value.</p>
+
+        <h2>100-Amp vs. 200-Amp Service: What Is the Difference?</h2>
+        <p>A 100-amp panel provides up to 24,000 watts at 240 volts, while a 200-amp panel doubles that capacity to 48,000 watts. Beyond raw capacity, a modern 200-amp main breaker panel gives you more physical breaker spaces, supports whole-home surge protection, and meets current California Electrical Code (CEC) standards.</p>
+
+        <h2>How a Load Calculation Determines Your Needs</h2>
+        <p>Not every home automatically needs 200 amps, though most benefit from it. A licensed electrician performs an NEC Article 220 load calculation based on your home&apos;s square footage, HVAC tonnage, major appliances, and planned additions like solar or EV charging.</p>
+
+        <h2>Permits and Utility Coordination in Glendale</h2>
+        <p>Upgrading from 100A to 200A requires a City of Glendale building permit and coordination with Glendale Water &amp; Power (GWP) for a temporary service disconnect and meter spot inspection. Working with a <a href="/electrical-panel-upgrade-glendale-ca" className="text-yellow-600 font-semibold hover:underline">licensed Glendale electrical contractor</a> ensures the permit, grounding upgrades, and GWP inspection go smoothly.</p>
       </>
     ),
     date: "2024-04-12",

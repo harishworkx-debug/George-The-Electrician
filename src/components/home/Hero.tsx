@@ -26,12 +26,12 @@ export function Hero() {
           </div>
 
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-[1.1] tracking-tight mb-6">
-            Electrician in{" "}
-            <span className="text-yellow-400">Glendale, CA</span>
+            Reliable Electrician in{" "}
+            <span className="text-yellow-400">Glendale, CA</span> for Homes &amp; Businesses
           </h1>
 
           <p className="text-lg lg:text-xl text-gray-300 leading-relaxed mb-8 max-w-xl">
-            Licensed, insured, and available 24/7. From <Link to="/electrical-panel-upgrade-glendale-ca" className="text-yellow-400 hover:underline">panel upgrades</Link> to <Link to="/emergency-electrician-glendale-ca" className="text-yellow-400 hover:underline">emergency repairs</Link> — we deliver clean, code-compliant electrical work with upfront pricing and a lifetime warranty.
+            Licensed and insured. From <Link to="/electrical-panel-upgrade-glendale-ca" className="text-yellow-400 hover:underline">panel upgrades</Link> to <Link to="/emergency-electrician-glendale-ca" className="text-yellow-400 hover:underline">emergency repairs</Link> — we deliver clean, code-compliant electrical work with upfront pricing.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4">
@@ -58,11 +58,11 @@ export function Hero() {
             </div>
             <div className="flex items-center gap-2 text-gray-300 text-sm">
               <Clock className="w-5 h-5 text-yellow-400" />
-              24/7 Emergency Service
+              Emergency Electrical Service
             </div>
             <div className="flex items-center gap-2 text-gray-300 text-sm">
               <Award className="w-5 h-5 text-yellow-400" />
-              Lifetime Workmanship Warranty
+              Code-Compliant Workmanship
             </div>
           </div>
         </div>

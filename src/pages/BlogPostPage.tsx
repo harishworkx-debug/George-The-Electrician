@@ -29,7 +29,7 @@ export function BlogPostPage() {
       name: "George The Electrician",
       logo: {
         "@type": "ImageObject",
-        url: "https://georgetheelectrician.com/logo.png"
+        url: "https://georgetheelectrician.co/logo.png"
       }
     }
   };

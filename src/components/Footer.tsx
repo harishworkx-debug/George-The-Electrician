@@ -15,7 +15,7 @@ export function Footer() {
               <span className="text-white font-bold text-lg">George The Electrician</span>
             </div>
             <p className="text-sm leading-relaxed mb-4">
-              Glendale's trusted licensed electrician for over 15 years. Residential, commercial, and emergency electrical services.
+              Licensed and insured electrician serving Glendale, CA. Residential, commercial, and emergency electrical services.
             </p>
             <div className="flex items-center gap-2 text-sm text-yellow-400 font-medium">
               <ShieldCheck className="w-4 h-4" />

@@ -2,12 +2,12 @@ import { ShieldCheck, Clock, Award, Phone, BadgeCheck, ThumbsUp } from "lucide-r
 import { business } from "@/data/business";
 
 const badges = [
-  { icon: ShieldCheck, title: "Licensed & Insured", desc: "CSLB certified, bonded, fully insured" },
-  { icon: Clock, title: "24/7 Emergency", desc: "Same fair rates, day or night" },
-  { icon: Award, title: "15+ Years Experience", desc: "Trusted by Glendale since 2010" },
+  { icon: ShieldCheck, title: "Licensed & Insured", desc: "CSLB #1024873, bonded & insured" },
+  { icon: Clock, title: "Emergency Service", desc: "Prompt response for urgent issues" },
+  { icon: Award, title: "Code-Compliant", desc: "NEC & local Glendale standards" },
   { icon: BadgeCheck, title: "Upfront Pricing", desc: "Flat-rate quotes, no surprises" },
-  { icon: ThumbsUp, title: "4.9★ Rating", desc: `${business.reviewCount} verified reviews` },
-  { icon: Phone, title: "Same-Day Service", desc: "Call before noon, see us today" },
+  { icon: ThumbsUp, title: "Local Reputation", desc: "Trusted by Glendale homeowners" },
+  { icon: Phone, title: "Same-Day Service", desc: "Call for current availability" },
 ];
 
 export function TrustBadges() {

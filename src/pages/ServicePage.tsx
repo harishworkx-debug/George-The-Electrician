@@ -22,14 +22,31 @@ export default function ServicePage({ slug: propSlug }: { slug?: string }) {
   const benefits = [
     { icon: ShieldCheck, title: "Licensed & Insured", desc: "CSLB certified, bonded, fully insured" },
     { icon: Clock, title: "Same-Day Available", desc: "Call before noon, see us today" },
-    { icon: Award, title: "Lifetime Warranty", desc: "Workmanship guaranteed for life" },
+    { icon: Award, title: "Code-Compliant", desc: "NEC & local Glendale standards" },
     { icon: Zap, title: "Upfront Pricing", desc: "Flat-rate quote before any work" },
   ];
+
+  const customTitles: Record<string, string> = {
+    "emergency-electrician-glendale-ca": "Emergency Electrician Glendale, CA | 24/7 Electrical Help",
+    "electrical-repair-glendale-ca": "Electrical Repair in Glendale, CA | George The Electrician",
+    "electrical-panel-upgrade-glendale-ca": "Electrical Panel Upgrade Glendale, CA | George",
+    "ev-charger-installation-glendale-ca": "EV Charger Installation Glendale, CA | George",
+    "residential-electrician-glendale-ca": "Residential Electrician Glendale, CA | George",
+  };
+
+  const customH1s: Record<string, string> = {
+    "emergency-electrician-glendale-ca": "Emergency Electrician in Glendale, CA – Fast Electrical Help",
+    "electrical-panel-upgrade-glendale-ca": "Electrical Panel Upgrades & Replacement in Glendale, CA",
+    "ev-charger-installation-glendale-ca": "Professional EV Charger Installation in Glendale, CA",
+  };
+
+  const pageTitle = customTitles[service.urlSlug] || `${service.title} | George The Electrician`;
+  const pageH1 = customH1s[service.urlSlug] || service.title;
 
   return (
     <>
       <SEO
-        title={`${service.title} | George The Electrician — Call (747) 269-3742`}
+        title={pageTitle}
         description={service.description}
         canonical={`/${service.urlSlug}`}
         schema={[
@@ -52,7 +69,7 @@ export default function ServicePage({ slug: propSlug }: { slug?: string }) {
             <span className="text-yellow-400">{service.shortTitle}</span>
           </nav>
           <h1 className="text-3xl lg:text-5xl font-bold text-white tracking-tight mb-4 max-w-3xl">
-            {service.title}
+            {pageH1}
           </h1>
           <p className="text-lg lg:text-xl text-gray-300 max-w-2xl mb-8">{service.tagline}</p>
           <a

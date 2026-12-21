@@ -6,10 +6,10 @@ const reasons = [
   "Licensed, bonded, and fully insured in California",
   "Upfront flat-rate pricing — no hourly billing, no surprises",
   "Same-day appointments available throughout Glendale",
-  "24/7 emergency service with no after-hours surcharge",
-  "Lifetime workmanship warranty on every repair and install",
+  "Emergency electrical service available",
+  "Code-compliant workmanship on every repair and install",
   "Clean, respectful technicians who protect your home",
-  "15+ years serving the Glendale community",
+  "Local electricians serving the Glendale community",
   "Free safety inspection with every service call",
 ];
 

@@ -6,7 +6,7 @@ export default function ContactPage() {
     <>
       <SEO
         title="Contact George The Electrician | Glendale, CA — Call (747) 269-3742"
-        description="Contact George The Electrician in Glendale, CA. Call (747) 269-3742 for same-day electrical service. Licensed, insured, 24/7 emergency available."
+        description="Contact George The Electrician in Glendale, CA. Call (747) 269-3742 for same-day electrical service. Licensed, insured, and ready to help."
         canonical="/contact"
       />
       <ContactSection />

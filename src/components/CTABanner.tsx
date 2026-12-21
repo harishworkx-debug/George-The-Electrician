@@ -8,7 +8,7 @@ interface CTABannerProps {
 
 export function CTABanner({
   title = "Need an Electrician in Glendale Today?",
-  subtitle = "Call now for same-day service, upfront pricing, and a lifetime workmanship warranty. No after-hours surcharge — ever.",
+  subtitle = "Call now for same-day service, upfront pricing, and code-compliant electrical workmanship.",
 }: CTABannerProps) {
   return (
     <section className="bg-gradient-to-r from-yellow-400 to-yellow-500 py-12 lg:py-16">

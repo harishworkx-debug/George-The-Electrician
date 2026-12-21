@@ -36,9 +36,12 @@ export default function LocationPage({ slug: propSlug }: { slug?: string }) {
     ? `Licensed electrician serving ${location.name}. Residential, commercial, emergency repair, panel upgrades, EV chargers & more. Same-day service. Call (747) 269-3742.`
     : `Complete electrical services in ${location.name} — residential, commercial, emergency, panel upgrades, EV chargers, lighting, inspections. Licensed electrician. Call (747) 269-3742.`;
 
-  const canonicalPath = isElectrician
-    ? `/electrician-${location.slug}`
-    : `/electrical-services-${location.slug}`;
+  const canonicalPath =
+    slug === "electrician-glendale-ca"
+      ? "/"
+      : isElectrician
+      ? `/electrician-${location.slug}`
+      : `/electrical-services-${location.slug}`;
 
   const h1 = isElectrician
     ? `Electrician in ${location.name}`

@@ -3,7 +3,7 @@
   <!-- Core Pages (8 URLs) -->
   <url>
     <loc>https://georgetheelectrician.co/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://georgetheelectrician.co/about</loc>
@@ -76,11 +76,7 @@
     <lastmod>2026-10-22</lastmod>
   </url>
 
-  <!-- Electrician Location Pages (5 URLs) -->
-  <url>
-    <loc>https://georgetheelectrician.co/electrician-glendale-ca</loc>
-    <lastmod>2026-10-22</lastmod>
-  </url>
+  <!-- Electrician Location Pages (4 URLs; /electrician-glendale-ca canonicalizes to /) -->
   <url>
     <loc>https://georgetheelectrician.co/electrician-pasadena-ca</loc>
     <lastmod>2026-10-22</lastmod>
@@ -135,7 +131,7 @@
   </url>
   <url>
     <loc>https://georgetheelectrician.co/blog/do-i-need-200-amp-electrical-panel</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://georgetheelectrician.co/blog/ev-charger-installation-requirements-glendale</loc>

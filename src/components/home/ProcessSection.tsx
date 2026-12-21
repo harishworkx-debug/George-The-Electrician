@@ -19,8 +19,8 @@ const steps = [
   },
   {
     icon: ShieldCheck,
-    title: "Warranty & Follow-Up",
-    desc: "Every job is backed by our lifetime workmanship warranty. We follow up to make sure everything works perfectly.",
+    title: "Testing & Follow-Up",
+    desc: "Every job is thoroughly tested for safety and code compliance. We follow up to make sure everything works properly.",
   },
 ];
 

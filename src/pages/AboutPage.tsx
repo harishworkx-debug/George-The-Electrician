@@ -8,7 +8,7 @@ export function AboutPage() {
     <>
       <SEO
         title="About George The Electrician | Master Electrician in Glendale, CA"
-        description="Learn about George The Electrician. With over 15 years of experience, we provide licensed, insured, and trusted electrical services to Glendale and Los Angeles County."
+        description="Learn about George The Electrician. We provide licensed, insured, and code-compliant electrical services to Glendale and Los Angeles County."
         canonical="/about"
       />
 
@@ -63,7 +63,7 @@ export function AboutPage() {
                 </div>
               </div>
             </div>
-            
+
             <div className="space-y-6">
               <h2 className="text-3xl lg:text-4xl font-bold text-gray-900">
                 Meet George
@@ -145,7 +145,7 @@ export function AboutPage() {
                 Real Project Experience
               </h2>
               <p className="text-lg text-gray-700 leading-relaxed">
-                We don't just fix outlets. Our portfolio spans complex electrical engineering challenges across Southern California. 
+                We don't just fix outlets. Our portfolio spans complex electrical engineering challenges across Southern California.
               </p>
               <ul className="space-y-4">
                 <li className="flex items-start gap-3">

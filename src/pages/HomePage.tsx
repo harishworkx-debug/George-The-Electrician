@@ -21,8 +21,8 @@ export default function HomePage() {
   return (
     <>
       <SEO
-        title="Glendale Electrician | George The Electrician"
-        description="George The Electrician is a trusted, licensed electrical contractor serving Glendale and surrounding areas for over 15 years. Contact us for all your electrical needs."
+        title="Electrician in Glendale, CA | George The Electrician"
+        description="Looking for an electrician in Glendale, CA? Contact George The Electrician for residential electrical repairs, panel upgrades, EV charger installation and emergency electrical services. Call today."
         canonical="/"
         schema={[buildFAQSchema(homeFAQs)]}
       />
